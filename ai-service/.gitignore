@@ -1,0 +1,8 @@
+node_modules/
+frontend/node_modules/
+backend/target/
+ai-service/__pycache__/
+backend/uploads/
+.vscode/
+.env
+*.pt

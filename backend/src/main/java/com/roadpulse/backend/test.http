@@ -1,0 +1,8 @@
+POST http://localhost:8080/api/issues
+Content-Type: application/json
+
+{
+  "description": "Huge pothole near the main road",
+  "latitude": 12.9716,
+  "longitude": 77.5946
+}
